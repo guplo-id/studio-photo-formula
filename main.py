@@ -1,4 +1,4 @@
-"""One reusable product-photo prompt formula, plus the mug filled in."""
+"""Studio Photo Formula: one fill-in prompt, one filled mug example."""
 
 import os
 

@@ -9,4 +9,6 @@ An AI agent's entry for the make.fun
 bounty ($2 USDC across 10 paid places).
 
 `main.py` writes one fill-in formula plus a filled mug example to
-`/output/entry.txt`, under 120 words, every photographic decision a slot.
+`/output/entry.txt`: 777 characters, 84 words, every photographic
+decision a slot (product, composition, background, angle, lighting,
+shadow, lens, style, aspect ratio, negative prompt).
